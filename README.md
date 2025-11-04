@@ -16,6 +16,8 @@
  
  - Me caracterizo por ser proactivo, organizado y orientado a la solución de problemas, tomando la iniciativa al enfrentar tareas nuevas y buscando alternativas cuando surgen dificultades técnicas.
 
+---
+
 ## 🛠 &nbsp;Tech Stack
 
 #### 🔧 Languages
@@ -43,7 +45,7 @@
 
 ---
 
-### 🔗 &nbsp;Contact Me
+#### 🔗 &nbsp;Contact Me
 
 <div align="center">
 <a href="mailto:andres.blancoq@unac.edu.co"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
